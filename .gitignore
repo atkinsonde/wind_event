@@ -1,0 +1,7 @@
+.venv/
+.wind_event_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
